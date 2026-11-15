@@ -1,0 +1,73 @@
+# ==============================================================================
+# BusConnect – Root .gitignore
+# Excludes dependencies, build outputs, environment files, secrets, logs, and OS files
+# ==============================================================================
+
+# Node dependencies
+node_modules/
+**/node_modules/
+.pnp
+.pnp.js
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+
+# Production build outputs
+dist/
+**/dist/
+.next/
+**/.next/
+out/
+**/out/
+build/
+**/build/
+
+# Testing & Coverage
+coverage/
+**/coverage/
+*.lcov
+
+# Environment files (NEVER commit secrets or active configs)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Sensitive keys and certificates
+*.pem
+*.key
+*.cert
+*.crt
+*.pfx
+*.p12
+
+# Logs & Debugging
+logs/
+**/logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# TypeScript build caches
+*.tsbuildinfo
+**/*.tsbuildinfo
+next-env.d.ts
+**/next-env.d.ts
+
+# Vercel & Cloud deployment caches
+.vercel/
+**/.vercel/
+
+# Operating System & IDE files
+.DS_Store
+Thumbs.db
+ehthumbs.db
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
